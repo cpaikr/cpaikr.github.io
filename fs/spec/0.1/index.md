@@ -445,7 +445,7 @@ the exact HTML and finite-output behavior.
 Files under `examples/` and `fixtures/valid/` MUST conform to the document
 schema and every semantic invariant above. Each file under `fixtures/invalid/`
 is intentionally nonconforming and has a matching entry in
-fixture manifest naming its expected failure.
+`manifest.json` naming its expected failure.
 
 Calculation-result and snapshot-diff fixtures are language-neutral expected
 outputs. A conforming validator MUST produce semantically equal objects for
